@@ -1,0 +1,6 @@
+{
+  "appId": "com.neondash.game",
+  "appName": "Neon Dash",
+  "webDir": "dist",
+  "backgroundColor": "#07061a"
+}
